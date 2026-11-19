@@ -1,5 +1,7 @@
 # Codex Daemon Web
 
+> **Deprecated:** This project is no longer recommended for new installations. Use [T3 Code](https://github.com/pingdotgg/t3code) instead. This repository remains available as historical reference.
+
 Use Codex from a browser while its official app-server runs on your own machine. Codex Daemon Web is a self-hosted web client: it connects to an existing Codex daemon and gives you a responsive chat interface without moving the daemon or your project files to another host.
 
 It is designed for one trusted operator. The web app does not start Codex for you. Start the official app-server under the account whose files and tools Codex should use, then connect the web app to it.
